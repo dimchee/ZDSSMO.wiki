@@ -6,4 +6,4 @@ Prijavite stvari koje ovde treba da stoje!!!
 - `\Placeholder[(veličina)]` - zadavanje veličine placeholdera
 - Dozvoljeno je koristiti i `\placeholder[(veličina)]`!
 - Jedinice takođe stavljati u `$$` odnosno u matematičko okruženje
-- Za bojenje koristiti `{\color{ <boja> } <text> }`
+- Za bojenje koristiti `{\color{ <boja> } <text> }` (template je updatovan da sadrzi xcolor paket)
