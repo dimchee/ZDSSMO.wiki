@@ -13,8 +13,20 @@ Prijavite stvari koje ovde treba da stoje!!!
 - Za nezgona poravnanja koristite tabelu (tabular) 
 - Za horizontalne item-e, dodati paket: \usepackage[inline]{enumitem}. Nakon toga \begin{enumerate*} treba da izgleda ovako: \begin{enumerate*}[label={\arabic*)}]. Poređaće ih u istom redu, i nakon svakog broja umesto 1. biće 1) itd. \item slobodno ređati jednog ispod drugog.
 
-`\begin{tabular}{ c c c }
+- Za tabele koristiti:
+```latex
+\begin{tabular}{ c c c }
  cell1 & cell2 & cell3 \\ 
  cell4 & cell5 & cell6 \\  
  cell7 & cell8 & cell9    
-\end{tabular}`
+\end{tabular}
+```
+
+- Za TACNO pozicioniranje figura koristiti
+```latex
+    \begin{figure}[H]
+        \center
+        \Placeholder[(3, 3)]{Ovde stoji opis ovog crteza}
+        \caption{Ovo je figura}
+    \end{figure}
+```
