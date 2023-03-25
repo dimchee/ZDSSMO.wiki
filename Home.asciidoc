@@ -11,6 +11,7 @@ Prijavite stvari koje ovde treba da stoje!!!
 - KORISTITE ENUMERATE / ITEMIZE!!!
 - Ako kucate oznaku koja ima i indeksom i eksponentom, kucajte kao u ovom primeru `{R_1}^2`
 - Za nezgona poravnanja koristite tabelu (tabular) 
+- Za horizontalne item-e, dodati paket: \usepackage[inline]{enumitem}. Nakon toga \begin{enumerate*} treba da izgleda ovako: \begin{enumerate*}[label={\arabic*)}]. Poređaće ih u istom redu, i nakon svakog broja umesto 1. biće 1) itd. \item slobodno ređati jednog ispod drugog.
 
 `\begin{tabular}{ c c c }
  cell1 & cell2 & cell3 \\ 
