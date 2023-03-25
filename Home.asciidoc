@@ -10,6 +10,7 @@ Prijavite stvari koje ovde treba da stoje!!!
 - Za stepene (uglovi) koristiti `$<eksponent>^\circ$`
 - KORISTITE ENUMERATE / ITEMIZE!!!
 - Za nezgona poravnanja koristite tabelu (tabular) 
+
 `\begin{tabular}{ c c c }
  cell1 & cell2 & cell3 \\ 
  cell4 & cell5 & cell6 \\  
