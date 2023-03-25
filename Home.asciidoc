@@ -30,3 +30,26 @@ Prijavite stvari koje ovde treba da stoje!!!
         \caption{Ovo je figura}
     \end{figure}
 ```
+- Za više alignova koji su jedni do drugih koristiti: (i `equation` isto)
+```latex
+    \begin{multicols}{2}
+    \begin{align*}
+        5 \cdot 1 &= 5 \\
+        5 \cdot 2 &= 5 + 5 = 10\\
+        5 \cdot 3 &= (5 + 5) + 5 = 10 + 5\\
+        5 \cdot 4 &= (5 + 5 + 5) + 5 = 15 + 5 = 20\\
+        5 \cdot 5 &= 20 + 5 = 25\\
+        5 \cdot 6 &= 25 + 5 = 30\\
+        5 \cdot 7 &= 30 + 5 = 35\\
+        5 \cdot 8 &= 35 + 5 = 40
+    \end{align*}
+    \break
+    \begin{align*}
+        8 \cdot 1 = 8 \\
+        8 \cdot 2 = 8 + 8 = 16 \\
+        8 \cdot 3 = (8 + 8) + 8 = 24 \\
+        8 \cdot 4 = 24 + 8 = 32 \\
+        8 \cdot 5 = 32 + 8 = 40
+    \end{align*}
+    \end{multicols}
+```
