@@ -9,6 +9,7 @@ Prijavite stvari koje ovde treba da stoje!!!
 - Za bojenje koristiti `{\color{ <boja> } <text> }` (template je updatovan da sadrzi xcolor paket)
 - Za stepene (uglovi) koristiti `$<eksponent>^\circ$`
 - KORISTITE ENUMERATE / ITEMIZE!!!
+- Ako kucate oznaku koja ima i indeksom i eksponentom, kucajte kao u ovom primeru `{R_1}^2`
 - Za nezgona poravnanja koristite tabelu (tabular) 
 
 `\begin{tabular}{ c c c }
