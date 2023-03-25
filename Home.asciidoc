@@ -1,1 +1,8 @@
 Prijavite stvari koje ovde treba da stoje!!!
+
+Za uvučeni sadržaj koristiti paragrafe! (prazna linija razmaka)
+
+`\dots` - ... - nabrajanje stvari
+`,,<tekst>"` - navodnici
+`\Placeholder[(veličina)]` - zadavanje veličine placeholdera
+Dozvoljeno je koristiti i `\placeholder[(veličina)]`!
